@@ -2,6 +2,8 @@
 
 Experimental source-only pre-release v0.1.0-alpha.1. This is an adaptation patch for [Horizon2iOS](https://github.com/ibuhs/Horizon2iOS), not a standalone game or official release.
 
+**Website:** [PortLibrary](https://portlibrary.com/)
+
 ## Status
 - Europe: Title ID 4D530AA4, Media ID 15E4FA3D, version 0.0.0.6. Local ARM64 iOS 26 build and Direct Metal initialization succeeded.
 - Mac test through PlayCover: runtime reported approximately 30 guest FPS after initial shader compilation; the user reported manually closing the app; the log ended with SIGSEGV, whose relation to shutdown is not established. Racing stability and physical iPhone support are unverified.
